@@ -25,11 +25,9 @@
 | **跨设备 AI 工作台** | 手机端多电脑 AI CLI 总指挥、持久化工作空间与端到端加密控制通道 |
 | **低延迟远控流媒体** | 60FPS 硬件采集编码、无状态 UDP 中继、XOR-FEC 抗丢包与 NAT 穿透 |
 
-<!--
-### 代表项目（准备公开开源时取消注释即可展示）
+### 代表项目
 
 - **[胖嘟 Pangdu](https://github.com/gaochiyifeng/pangdu)** — 100% 纯自研 GNU GPL-3.0 + 商业双许可跨设备 AI 总指挥工作台 & 原生 60FPS 双向远程控制引擎（Linux 服务端 · Android · Windows · macOS · iOS）。
--->
 
 ### 常用技术栈
 
