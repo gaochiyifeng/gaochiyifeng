@@ -28,7 +28,7 @@
 <!--
 ### 代表项目（准备公开开源时取消注释即可展示）
 
-- **[胖嘟 Pangdu](https://github.com/gaochiyifeng/pangdu)** — 100% 纯自研 Apache-2.0 跨设备 AI 总指挥工作台 & 原生 60FPS 远程桌面引擎（Linux 服务端 · Android · Windows · macOS · iOS）。
+- **[胖嘟 Pangdu](https://github.com/gaochiyifeng/pangdu)** — 100% 纯自研 GNU GPL-3.0 + 商业双许可跨设备 AI 总指挥工作台 & 原生 60FPS 双向远程控制引擎（Linux 服务端 · Android · Windows · macOS · iOS）。
 -->
 
 ### 常用技术栈
